@@ -10,6 +10,7 @@ app=build/HomelabBar.app
 rm -rf build && mkdir -p "$app/Contents/MacOS"
 cp "$bin" "$app/Contents/MacOS/"
 sed "s/<string>1.0<\/string>/<string>$version<\/string>/" Info.plist > "$app/Contents/Info.plist"
+mkdir -p "$app/Contents/Resources" && cp Resources/AppIcon.icns "$app/Contents/Resources/"
 if [ -n "$SIGN_IDENTITY" ]; then
   codesign --force --options runtime --timestamp --sign "$SIGN_IDENTITY" "$app"
 else

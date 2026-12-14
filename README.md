@@ -1,3 +1,5 @@
+<p align="center"><img src="Resources/AppIcon.svg" width="128" alt="HomelabBar icon"></p>
+
 # HomelabBar
 
 A macOS menu bar app for your homelab, in the spirit of [Stats](https://github.com/exelban/stats):

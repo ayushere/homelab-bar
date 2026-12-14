@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#303540"/>
+      <stop offset="1" stop-color="#15171C"/>
+    </linearGradient>
+    <linearGradient id="unit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4A505D"/>
+      <stop offset="1" stop-color="#363B46"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bg)" filter="url(#shadow)"/>
+  <rect x="102" y="102" width="820" height="820" rx="183" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="4"/>
+
+  <rect x="222" y="247" width="580" height="150" rx="38" fill="url(#unit)"/>
+  <circle cx="300" cy="322" r="30" fill="#7DD3C8" opacity="0.55" filter="url(#glow)"/>
+  <circle cx="300" cy="322" r="22" fill="#7DD3C8"/>
+  <rect x="368" y="308" width="364" height="28" rx="14" fill="#1C1F25"/>
+  <rect x="368" y="308" width="218" height="28" rx="14" fill="#7DD3C8"/>
+
+  <rect x="222" y="437" width="580" height="150" rx="38" fill="url(#unit)"/>
+  <circle cx="300" cy="512" r="30" fill="#7DD3C8" opacity="0.55" filter="url(#glow)"/>
+  <circle cx="300" cy="512" r="22" fill="#7DD3C8"/>
+  <rect x="368" y="498" width="364" height="28" rx="14" fill="#1C1F25"/>
+  <rect x="368" y="498" width="128" height="28" rx="14" fill="#7DD3C8"/>
+
+  <rect x="222" y="627" width="580" height="150" rx="38" fill="url(#unit)"/>
+  <circle cx="300" cy="702" r="30" fill="#F0A64B" opacity="0.55" filter="url(#glow)"/>
+  <circle cx="300" cy="702" r="22" fill="#F0A64B"/>
+  <rect x="368" y="688" width="364" height="28" rx="14" fill="#1C1F25"/>
+  <rect x="368" y="688" width="310" height="28" rx="14" fill="#F0A64B"/>
+</svg>
