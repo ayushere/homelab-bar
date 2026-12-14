@@ -1,0 +1,6 @@
+.build/
+build/
+.swiftpm/
+# design mock with real host names/IPs
+design.html
+.DS_Store
